@@ -32,3 +32,10 @@
 https://github.com/user-attachments/assets/c155f7a4-20f5-421c-b854-c9236a9c66fb 
 
 
+https://github.com/user-attachments/assets/60bd68a4-bc92-4449-abbc-5c76de68434c
+
+
+**MOCKUP**
+
+
+<img width="129" height="100" alt="Screenshot 2025-11-13 064938" src="https://github.com/user-attachments/assets/861d80f9-dfd9-4c36-9640-2e6fbffe7293" />
